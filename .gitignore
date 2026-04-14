@@ -1,0 +1,7 @@
+.DS_Store
+*.log
+node_modules/
+
+# original high-res source photos (web-optimized copies live directly in images/)
+images/burns family photo/
+images/thanksgiving outreach/
